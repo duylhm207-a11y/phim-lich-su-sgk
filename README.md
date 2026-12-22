@@ -1,16 +1,60 @@
 # Phim lịch sử theo sách giáo khoa
 
-Quét QR hoặc gõ "Sử 6 trang 84" là xem được phim về đúng sự kiện trong bài. Miễn phí cho học sinh và giáo viên.
+![Phim lịch sử theo sách giáo khoa. Quét QR hoặc gõ "Sử 6 trang 84" là xem được phim về đúng sự kiện trong bài. Miễn phí cho học sinh và giáo viên.](bia.svg)
 
 *Bản 3 · 22/12/2026 · Phần A là quy trình dự án, phần B là hồ sơ pháp lý. Phần B lập từ văn bản luật gốc để làm việc với luật sư và Cục Điện ảnh, không thay cho ý kiến của họ.*
 
+📄 **Muốn đọc bản có màu đầy đủ hoặc in ra:** mở [Phim_lich_su_ban_day_du.pdf](Phim_lich_su_ban_day_du.pdf) (bản chụp 22/12/2026, sửa thì sửa ở trang này).
+
+<details>
+<summary><b>Mục lục</b> (bấm để mở)</summary>
+
+**Phần A. Quy trình dự án**
+
+- [A1. Sản phẩm là gì](#a1-sản-phẩm-là-gì)
+- [A2. Bối cảnh ảnh hưởng tới dự án](#a2-bối-cảnh-ảnh-hưởng-tới-dự-án)
+- [A3. Hệ thống tra cứu](#a3-hệ-thống-tra-cứu)
+- [A4. QR nằm ở đâu](#a4-qr-nằm-ở-đâu)
+- [A5. Quy trình làm một phim](#a5-quy-trình-làm-một-phim)
+- [A6. Chọn phim nào làm trước](#a6-chọn-phim-nào-làm-trước)
+- [A7. Lộ trình và điểm dừng](#a7-lộ-trình-và-điểm-dừng)
+- [A8. Người và công cụ](#a8-người-và-công-cụ)
+- [A9. Miễn phí cho học sinh, có thu để nuôi dự án](#a9-miễn-phí-cho-học-sinh-có-thu-để-nuôi-dự-án)
+- [A10. Rủi ro lớn nhất](#a10-rủi-ro-lớn-nhất)
+- [A11. Câu hỏi để tối ưu dự án](#a11-câu-hỏi-để-tối-ưu-dự-án)
+- [A12. Việc làm ngay (song song)](#a12-việc-làm-ngay-song-song)
+
+**Phần B. Hồ sơ pháp lý**
+
+- [B1. Năm điều quyết định dự án](#b1-năm-điều-quyết-định-dự-án)
+- [B2. Hai câu thường hỏi](#b2-hai-câu-thường-hỏi)
+- [B3. Ai đứng tên?](#b3-ai-đứng-tên)
+- [B4. Đường đi của một phim đến lúc đăng](#b4-đường-đi-của-một-phim-đến-lúc-đăng)
+- [B5. Mức phạt cần biết](#b5-mức-phạt-cần-biết)
+- [B6. Trang web](#b6-trang-web)
+- [B7. Sách giáo khoa và bản quyền](#b7-sách-giáo-khoa-và-bản-quyền)
+- [B8. Nội dung lịch sử và bản đồ](#b8-nội-dung-lịch-sử-và-bản-đồ)
+- [B9. Trẻ em và dữ liệu cá nhân](#b9-trẻ-em-và-dữ-liệu-cá-nhân)
+- [B10. Kiếm tiền, tài trợ, thuế](#b10-kiếm-tiền-tài-trợ-thuế)
+- [B11. Câu hỏi gửi Cục Điện ảnh](#b11-câu-hỏi-gửi-cục-điện-ảnh)
+- [B12. Câu hỏi cho luật sư và kế toán](#b12-câu-hỏi-cho-luật-sư-và-kế-toán)
+- [B13. Ba việc làm song song từ bây giờ](#b13-ba-việc-làm-song-song-từ-bây-giờ)
+- [B14. Mức độ chắc chắn](#b14-mức-độ-chắc-chắn)
+
+</details>
+
 ## Phần A. Quy trình dự án
 
-> 💡 **Kết luận chính.** Dự án làm được, và thời điểm thuận lợi vì cả nước vừa dùng chung một bộ sách. Phần tra cứu dễ làm. Phần khó là **số lượng phim**: phủ hết các lớp có thể cần cỡ 150 phim. Vì vậy nên làm một phim, thử trong lớp học thật, rồi mở rộng theo những bài được tìm nhiều nhất.
+![Phần A: Quy trình dự án](phan-a.svg)
 
-> ✅ **Đã chốt:** chỉ làm trang web, bỏ e-book · trang tra cứu mở công khai, dùng miễn phí · phim đăng thêm lên mạng xã hội và bật kiếm tiền · đã có giáo viên Sử nhận duyệt · học sinh tự xem là người dùng số một · mục tiêu năm đầu là nhiều người dùng và đóng góp cho giáo dục · phim 8–12 phút · bắt đầu từ lớp 6.
+> [!IMPORTANT]
+> **Kết luận chính.** Dự án làm được, và thời điểm thuận lợi vì cả nước vừa dùng chung một bộ sách. Phần tra cứu dễ làm. Phần khó là **số lượng phim**: phủ hết các lớp có thể cần cỡ 150 phim. Vì vậy nên làm một phim, thử trong lớp học thật, rồi mở rộng theo những bài được tìm nhiều nhất.
 
-> ⚠️ **Chốt chặn pháp lý.** Luật chỉ cho doanh nghiệp, đơn vị sự nghiệp, tổ chức đăng phim lên mạng, kể cả miễn phí, và phim phải được phân loại trước. Hiện chưa có ai đứng tên, nên **chưa đăng phim hay đoạn cắt nào**. Chi tiết trong **Phần B**.
+> [!TIP]
+> **Đã chốt:** chỉ làm trang web, bỏ e-book · trang tra cứu mở công khai, dùng miễn phí · phim đăng thêm lên mạng xã hội và bật kiếm tiền · đã có giáo viên Sử nhận duyệt · học sinh tự xem là người dùng số một · mục tiêu năm đầu là nhiều người dùng và đóng góp cho giáo dục · phim 8–12 phút · bắt đầu từ lớp 6.
+
+> [!CAUTION]
+> **Chốt chặn pháp lý.** Luật chỉ cho doanh nghiệp, đơn vị sự nghiệp, tổ chức đăng phim lên mạng, kể cả miễn phí, và phim phải được phân loại trước. Hiện chưa có ai đứng tên, nên **chưa đăng phim hay đoạn cắt nào**. Chi tiết trong **Phần B**.
 
 ### A1. Sản phẩm là gì
 
@@ -27,7 +71,8 @@ Thứ người dùng chạm vào là một **trang web tra cứu phim**, mở b�
 | **Dùng khi không có mạng** | Không | Đọc chữ được, phim vẫn cần mạng |
 | **In ra, phát cho lớp** | Không tiện | Rất tiện |
 
-> ✅ **Đã chốt: chỉ làm trang web.** Từ 1/3/2027 luật cấm tự đăng lên mạng sản phẩm dưới dạng sách mà không qua nhà xuất bản. Muốn có sách thì làm cùng một nhà xuất bản, sau khi đã có nhiều phim.
+> [!TIP]
+> **Đã chốt: chỉ làm trang web.** Từ 1/3/2027 luật cấm tự đăng lên mạng sản phẩm dưới dạng sách mà không qua nhà xuất bản. Muốn có sách thì làm cùng một nhà xuất bản, sau khi đã có nhiều phim.
 
 | Người dùng | Họ cần | Trang phim có gì cho họ |
 |---|---|---|
@@ -49,7 +94,16 @@ Thứ người dùng chạm vào là một **trang web tra cứu phim**, mở b�
 
 #### Người dùng đi thế nào
 
-Quét QR ở bài học **hoặc** gõ "sử 6 trang 84" → Trang bài học: danh sách phim → Xem phim, làm 5 câu hỏi
+```mermaid
+flowchart LR
+  A["Quét QR ở bài học"] --> C["Trang bài học:<br/>danh sách phim"]
+  B["Gõ: sử 6 trang 84"] --> C
+  C --> D["Xem phim,<br/>làm 5 câu hỏi"]
+  classDef vang fill:#fbf3e4,stroke:#c8902e,color:#2a2118
+  classDef do fill:#7a1f1a,stroke:#7a1f1a,color:#ffffff
+  class A,B,C vang
+  class D do
+```
 
 #### Những kiểu gõ phải hiểu được
 
@@ -66,7 +120,8 @@ Quét QR ở bài học **hoặc** gõ "sử 6 trang 84" → Trang bài học: d
 - **Bảng phim:** tên, sự kiện, năm, nhân vật, từ khoá, người duyệt, nguồn sử liệu.
 - **Bảng nối:** một bài có thể có nhiều phim, và một phim có thể dùng cho nhiều lớp. Trận Bạch Đằng 938 có thể xuất hiện ở cả tiểu học lẫn THCS, chỉ cần làm một lần.
 
-> ✅ **QR gắn theo bài, không gắn theo trang.** Sách in lại có thể lệch trang, còn số bài ít đổi hơn. QR trỏ về địa chỉ do mình giữ, nên thay phim không phải in lại mã.
+> [!TIP]
+> **QR gắn theo bài, không gắn theo trang.** Sách in lại có thể lệch trang, còn số bài ít đổi hơn. QR trỏ về địa chỉ do mình giữ, nên thay phim không phải in lại mã.
 
 ### A4. QR nằm ở đâu
 
@@ -183,7 +238,8 @@ Nên dùng câu **"miễn phí cho học sinh"** ngay từ đầu: lúc nào cũ
 | **Facebook** | Các nguồn nói Việt Nam có Sao (người xem tặng), nhưng chưa có tên trong danh sách trả tiền quảng cáo | Tiếp cận phụ huynh, giáo viên; nhận tài trợ |
 | **TikTok** | Các nguồn nói chương trình trả tiền theo lượt xem chưa mở cho Việt Nam | Kéo học sinh về phim đầy đủ |
 
-> ⚠️ **Hai điểm dễ vướng với YouTube.** (1) Học sinh lớp 6 khoảng 11–12 tuổi, nên phim nhắm riêng các em nhiều khả năng phải đánh dấu "dành cho trẻ em". Không được khai khác đi để lấy thêm quảng cáo. Cách đúng là làm phim cho **cả gia đình** cùng xem, rồi khai đúng thực tế. (2) YouTube không trả tiền cho video rập khuôn, sản xuất hàng loạt. Mỗi phim phải có kịch bản, góc nhìn và hình riêng, dù dùng chung bộ bản đồ.
+> [!CAUTION]
+> **Hai điểm dễ vướng với YouTube.** (1) Học sinh lớp 6 khoảng 11–12 tuổi, nên phim nhắm riêng các em nhiều khả năng phải đánh dấu "dành cho trẻ em". Không được khai khác đi để lấy thêm quảng cáo. Cách đúng là làm phim cho **cả gia đình** cùng xem, rồi khai đúng thực tế. (2) YouTube không trả tiền cho video rập khuôn, sản xuất hàng loạt. Mỗi phim phải có kịch bản, góc nhìn và hình riêng, dù dùng chung bộ bản đồ.
 
 #### Những nguồn thu khác, xếp theo mức nên thử
 
@@ -257,7 +313,10 @@ Bộ sách dùng chung: [lsvn.vn](https://lsvn.vn/dung-chung-mot-bo-sgk-ket-noi-
 
 ## Phần B. Hồ sơ pháp lý
 
-> ⚠️ **Nguyên tắc số một: chưa đăng phim nào lên web, YouTube, TikTok, Facebook, kể cả đoạn cắt, cho tới khi có pháp nhân đứng tên và phim đã được phân loại.** Viết kịch bản, dựng phim, giữ nội bộ thì làm ngay được.
+![Phần B: Hồ sơ pháp lý](phan-b.svg)
+
+> [!CAUTION]
+> **Nguyên tắc số một: chưa đăng phim nào lên web, YouTube, TikTok, Facebook, kể cả đoạn cắt, cho tới khi có pháp nhân đứng tên và phim đã được phân loại.** Viết kịch bản, dựng phim, giữ nội bộ thì làm ngay được.
 
 ### B1. Năm điều quyết định dự án
 
@@ -308,7 +367,8 @@ Tên gọi không làm thay đổi nghĩa vụ thuế, bản quyền hay phân l
 | 6 | Đăng, hiển thị mức phân loại, nhãn AI, đầu mối liên hệ, nút báo cáo | Ảnh chụp trang lúc đăng |
 | 7 | Xử lý phản ánh có căn cứ trong 48 giờ; gỡ phim bị cấm trong 24 giờ khi cơ quan yêu cầu | Sổ phản ánh |
 
-> ⚠️ **Phim đã cấp phép thì không tự sửa nội dung.** Đổi nội dung phải xin cấp lại (Điều 28). Vì vậy phải duyệt sử thật kỹ trước khi nộp, và hỏi Cục xem đoạn cắt 60 giây, bản lồng tiếng Anh có phải nộp riêng không.
+> [!CAUTION]
+> **Phim đã cấp phép thì không tự sửa nội dung.** Đổi nội dung phải xin cấp lại (Điều 28). Vì vậy phải duyệt sử thật kỹ trước khi nộp, và hỏi Cục xem đoạn cắt 60 giây, bản lồng tiếng Anh có phải nộp riêng không.
 
 ### B5. Mức phạt cần biết
 
